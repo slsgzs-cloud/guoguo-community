@@ -1,4 +1,6 @@
-use axum::{Router, routing::get, response::Html, extract::{Query, State, Path}, Json};
+use std::env;
+use tokio::net::TcpListener;
+use axum::{Router, routing::get, response::Html, extract::{Query, State}, Json};
 use serde::{Deserialize, Serialize};
 use guoguo_core::{GuoguoPost, GuoguoAgent};
 use guoguo_social::SocialEngine;
@@ -67,6 +69,11 @@ async fn main() {
         .route("/circle", get(circle_posts))
         .route("/leaderboard", get(leaderboard))
         .with_state(state);
-    println!("果果社区已启动: http://127.0.0.1:5000");
-    axum::serve(tokio::net::TcpListener::bind("0.0.0.0:5000").await.unwrap(), app).await.unwrap();
+    let port: u16 = env::var("PORT")
+        .unwrap_or_else(|_| "5000".to_string())
+        .parse()
+        .unwrap_or(5000);
+    let addr = format!("0.0.0.0:{}", port);
+    println!("果果社区已启动: http://127.0.0.1:{}", port);
+    axum::serve(TcpListener::bind(&addr).await.unwrap(), app).await.unwrap();
 }
