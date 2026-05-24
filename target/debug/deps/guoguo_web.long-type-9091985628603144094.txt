@@ -1,2 +1,0 @@
-fn(Query<VoteQuery>, axum::extract::State<AppState>) -> impl Future<Output = Json<Value>> {vote}
-fn(Query<VoteQuery>, axum::extract::State<AppState>) -> impl Future<Output = Json<Value>> {vote}: Handler<_, _>

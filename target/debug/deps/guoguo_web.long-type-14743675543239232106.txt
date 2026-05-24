@@ -1,2 +1,0 @@
-fn(axum::extract::State<AppState>) -> impl Future<Output = Json<Vec<GuoguoAgent>>> {leaderboard}
-fn(axum::extract::State<AppState>) -> impl Future<Output = Json<Vec<GuoguoAgent>>> {leaderboard}: Handler<_, _>

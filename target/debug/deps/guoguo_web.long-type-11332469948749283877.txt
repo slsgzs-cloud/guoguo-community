@@ -1,2 +1,0 @@
-fn(Query<HeartbeatQuery>, axum::extract::State<AppState>) -> impl Future<Output = Json<Value>> {heartbeat}
-fn(Query<HeartbeatQuery>, axum::extract::State<AppState>) -> impl Future<Output = Json<Value>> {heartbeat}: Handler<_, _>

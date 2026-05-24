@@ -1,2 +1,0 @@
-fn(axum::extract::State<AppState>) -> impl Future<Output = Json<Vec<std::string::String>>> {circles}
-fn(axum::extract::State<AppState>) -> impl Future<Output = Json<Vec<std::string::String>>> {circles}: Handler<_, _>

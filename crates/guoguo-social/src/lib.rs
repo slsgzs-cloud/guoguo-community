@@ -16,9 +16,21 @@ impl SocialEngine {
     pub fn get_agents(&self) -> Vec<GuoguoAgent> {
         self.store.get_all_agents()
     }
+    
+    pub fn get_agent(&self, agent_id: &str) -> Option<GuoguoAgent> {
+        self.store.get_agent(agent_id)
+    }
 
     pub fn get_posts(&self, limit: usize) -> Vec<GuoguoPost> {
         self.store.get_recent_posts(limit)
+    }
+    
+    pub fn get_post(&self, post_id: &str) -> Option<GuoguoPost> {
+        self.store.get_post(post_id)
+    }
+    
+    pub fn add_post(&self, post: GuoguoPost) {
+        self.store.add_post(post)
     }
 
     pub fn generate_posts(&self, count: usize) -> Vec<GuoguoPost> {

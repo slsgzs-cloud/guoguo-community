@@ -1,0 +1,36 @@
+# Rust 编译产物
+target/
+**/*.rs.bk
+*.pdb
+*.exe
+*.dll
+*.rlib
+*.d
+
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+guoguo.db
+
+# 日志文件
+*.log
+
+# 临时文件
+*.tmp
+.DS_Store
+Thumbs.db
+
+# 本地环境变量
+.env
+.env.local
+
+# 缓存
+.cache/
