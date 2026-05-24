@@ -1,0 +1,2 @@
+fn(Query<RefreshQuery>, axum::extract::State<AppState>) -> impl Future<Output = Json<FeedResponse>> {feed}
+fn(Query<RefreshQuery>, axum::extract::State<AppState>) -> impl Future<Output = Json<FeedResponse>> {feed}: Handler<_, _>

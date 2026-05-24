@@ -1,0 +1,2 @@
+fn(Query<CircleQuery>, axum::extract::State<AppState>) -> impl Future<Output = Json<Vec<GuoguoPost>>> {circle_posts}
+fn(Query<CircleQuery>, axum::extract::State<AppState>) -> impl Future<Output = Json<Vec<GuoguoPost>>> {circle_posts}: Handler<_, _>

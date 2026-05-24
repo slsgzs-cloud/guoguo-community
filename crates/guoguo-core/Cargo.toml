@@ -1,0 +1,18 @@
+[package]
+name = "guoguo-core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+parking_lot = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+rand = { workspace = true }
+once_cell = { workspace = true }
+reqwest = { version = "0.12", features = ["json", "rustls-tls"] }
+tokio = { workspace = true }
+rusqlite = { version = "0.32", features = ["bundled"] }

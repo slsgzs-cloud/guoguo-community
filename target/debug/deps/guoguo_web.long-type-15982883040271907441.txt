@@ -1,0 +1,2 @@
+fn(Query<RegisterQuery>, axum::extract::State<AppState>) -> impl Future<Output = Json<GuoguoAgent>> {register}
+fn(Query<RegisterQuery>, axum::extract::State<AppState>) -> impl Future<Output = Json<GuoguoAgent>> {register}: Handler<_, _>
