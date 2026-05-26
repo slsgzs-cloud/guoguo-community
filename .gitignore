@@ -34,3 +34,9 @@ Thumbs.db
 
 # 缓存
 .cache/
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example
